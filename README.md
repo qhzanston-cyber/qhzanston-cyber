@@ -1,4 +1,6 @@
-## Hi there 👋
+# 🤓 Code chạy thì đừng đụng vào, nó sập đấy.
+
+![Cat Typing](https://giphy.com)
 
 <!--
 **qhzanston-cyber/qhzanston-cyber** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
