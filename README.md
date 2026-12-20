@@ -1,5 +1,5 @@
 
-Hi there, I'm GILDEBVOID 
+Hi there, I'm Zan 
 
 - 🫠 Still learning, just curious.
 - 🫠 Just figuring things out and exploring new 
