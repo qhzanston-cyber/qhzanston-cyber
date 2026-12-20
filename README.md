@@ -1,8 +1,6 @@
-
-Hi there, I'm Zan 
-
-- 🫠 Still learning, just curious.
-- 🫠 Just figuring things out and exploring new 
+<p align="center">
+  <img src="./ten-anh.gif" width="400" />
+</p>
 
 
 
