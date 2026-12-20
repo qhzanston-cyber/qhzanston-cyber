@@ -1,5 +1,8 @@
-# 🤓 Code chạy thì đừng đụng vào, nó sập đấy.
 
+Hi there, I'm GILDEBVOID 
+
+- 🫠 Still learning, just curious.
+- 🫠 Just figuring things out and exploring new 
 ![Mèo đang gõ](https://giphy.com)
 
 
