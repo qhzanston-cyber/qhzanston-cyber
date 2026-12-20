@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="./ten-anh.gif" width="400" />
-</p>
+[![IMG-20261220-195034.jpg](https://i.postimg.cc/9fy0rppD/IMG-20261220-195034.jpg)](https://postimg.cc/062P47hv)
 
 
 
